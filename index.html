@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pratik Dawkhar | R&D Executive, Industrial Automation & Software Engineer</title>
+  <link rel="icon" href="./img/Logo1.ico" />
+  <meta name="description" content="Official portfolio of Pratik Dawkhar — R&D Executive with 1.5+ years at Mack Pharmatech Pvt. Ltd. and pursuing MCA, specializing in Industrial Automation, PLC & HMI Systems (Mitsubishi FX5U, Allen-Bradley MicroLogix 1400, Panel 800 T4/T7, Weintek), DAAS/STHIR Software, and Python/MySQL Development." />
+  <meta name="keywords" content="Pratik Dawkhar, R&D Executive, MCA, Mack Pharmatech, Industrial Automation, PLC Programmer, Mitsubishi FX5U, Allen-Bradley MicroLogix 1400, Panel 800 T4 T7, Weintek HMI, DAAS Software, SOP Documentation, Python Developer, MySQL" />
+  <meta name="author" content="Pratik Dawkhar" />
+  <meta property="og:title" content="Pratik Dawkhar | R&D Executive & Automation Software Engineer" />
+  <meta property="og:description" content="Bridging industrial automation hardware (PLC, Panel 800 T4/T7 & Weintek HMI, 4-20 mA, LUX/UV & biometric integration) with resilient DAAS software, SOP validation, and Python/MySQL systems." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Structured Data (JSON-LD) for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Pratik Dawkhar",
+    "jobTitle": "R&D Executive",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Mack Pharmatech Pvt. Ltd."
+    },
+    "email": "mailto:dawkharpratik2002@gmail.com",
+    "telephone": "+917448221267",
+    "url": "https://www.linkedin.com/in/dawkharpratik?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "sameAs": [
+      "https://www.linkedin.com/in/dawkharpratik?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "https://www.linkedin.com/in/pratik-dawkhar-803629257",
+      "https://www.instagram.com/papubhahi?utm_source=qr&fqnt=MXVweHF4YjlmOHE3ag%3D%3D"
+    ],
+    "knowsAbout": [
+      "Industrial Automation",
+      "PLC Programming",
+      "Mitsubishi FX5U",
+      "Allen-Bradley MicroLogix 1400",
+      "Allen-Bradley Panel 800 T4 and T7",
+      "Weintek HMI",
+      "DAAS Software",
+      "SOP Documentation",
+      "Python",
+      "MySQL",
+      "4-20 mA Analog Signals",
+      "LUX and UV Sensor Integration"
+    ]
+  }
+  </script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#06090f',
+            surface: '#0c121e',
+            surfaceLight: '#131c2e',
+            accentCyan: '#38bdf8',
+            accentEmerald: '#10b981',
+          },
+          animation: {
+            'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'float': 'float 6s ease-in-out infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #06090f;
+      color: #e2e8f0;
+      overflow-x: hidden;
+    }
+
+    /* Engineering subtle dot matrix background */
+    .bg-engineering-grid {
+      background-image: radial-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    /* Glassmorphism panels */
+    .glass-panel {
+      background: rgba(12, 18, 30, 0.72);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .glass-card {
+      background: linear-gradient(145deg, rgba(16, 24, 39, 0.85), rgba(9, 14, 24, 0.92));
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.35);
+      box-shadow: 0 20px 40px -15px rgba(2, 132, 199, 0.18);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #06090f;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+
+    /* Animated SVG Waveform line */
+    .signal-path {
+      stroke-dasharray: 240;
+      stroke-dashoffset: 240;
+      animation: drawSignal 4s linear infinite;
+    }
+    @keyframes drawSignal {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    /* Print styles for clean PDF Resume printing */
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #printable-resume-sheet, #printable-resume-sheet * {
+        visibility: visible;
+      }
+      #printable-resume-sheet {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #ffffff !important;
+        color: #0f172a !important;
+        padding: 24px !important;
+        border: none !important;
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-sky-500/30 selection:text-sky-200">
+
+  <!-- Ambient Top Lighting -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-40 left-1/4 w-[520px] h-[520px] rounded-full bg-sky-500/10 blur-[130px] animate-pulse-slow"></div>
+    <div class="absolute top-1/3 -right-32 w-[440px] h-[440px] rounded-full bg-emerald-500/10 blur-[130px]"></div>
+    <div class="absolute inset-0 bg-engineering-grid opacity-60"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="fixed top-0 inset-x-0 z-40 glass-panel border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand Identity -->
+      <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-400 to-emerald-400 p-[1px] shadow-lg shadow-sky-500/20">
+          <div class="w-full h-full bg-obsidian rounded-[11px] flex items-center justify-center font-display font-bold text-sm text-white group-hover:bg-slate-900 transition">
+            PD
+          </div>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display font-bold text-sm sm:text-base tracking-tight text-white leading-none">Pratik Dawkhar</span>
+          <span class="font-mono text-[10px] text-sky-400 tracking-wider uppercase mt-1">R&amp;D &amp; Automation Eng.</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#skills" class="hover:text-white transition">Expertise</a>
+        <a href="#projects" class="hover:text-white transition">Projects</a>
+        <a href="#rnd" class="hover:text-white transition">R&amp;D Lab</a>
+        <a href="#experience" class="hover:text-white transition">Journey</a>
+        <a href="#services" class="hover:text-white transition">Services</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </nav>
+
+      <!-- Command Palette Trigger & Resume Action -->
+      <div class="flex items-center gap-2.5">
+        <button id="open-search-btn" type="button" aria-label="Search Portfolio"
+          class="flex items-center gap-2.5 px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-slate-300 transition group">
+          <i data-lucide="search" class="w-3.5 h-3.5 text-sky-400"></i>
+          <span class="hidden sm:inline text-slate-400 group-hover:text-slate-200">Quick Search...</span>
+          <kbd class="hidden md:inline-flex items-center gap-0.5 px-1.5 py-0.5 text-[10px] font-mono text-slate-400 bg-obsidian/80 border border-white/10 rounded">
+            Ctrl K
+          </kbd>
+        </button>
+
+        <a href="#resume"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-xs transition shadow-md shadow-sky-500/20">
+          <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+          <span>Resume</span>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu"
+          class="lg:hidden p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-white/10 bg-obsidian/95 backdrop-blur-xl px-4 pt-3 pb-5 space-y-2">
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">About &amp; Profile</a>
+      <a href="#skills" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">Technical Expertise</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">Engineering Projects</a>
+      <a href="#rnd" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">R&amp;D Investigations</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">Experience &amp; Education</a>
+      <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/5">Services &amp; Collaboration</a>
+      <a href="#resume" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-sky-400 hover:bg-white/5">Resume Preview &amp; Download</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-emerald-400 hover:bg-white/5">Contact Me</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top" class="relative z-10 pt-24 sm:pt-28">
+
+    <!-- 3. HERO SECTION -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 lg:pb-28">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Column: Identity, Headline & Actions -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Current Role Status Badge -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/25 text-xs font-medium text-sky-300">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+            </span>
+            <span>R&amp;D Executive (1.5+ Yrs) at Mack Pharmatech Pvt. Ltd. • Pursuing MCA</span>
+          </div>
+
+          <!-- Compelling Headline -->
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] text-white tracking-tight leading-[1.12]">
+            Engineering Industrial Automation &amp;
+            <span class="bg-gradient-to-r from-sky-400 via-cyan-300 to-emerald-400 bg-clip-text text-transparent">
+              Intelligent Software Systems.
+            </span>
+          </h1>
+
+          <!-- Concise Expertise Summary -->
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+            I am <strong class="text-white font-semibold">Pratik Dawkhar</strong> — an R&amp;D Executive with <strong class="text-white font-semibold">1.5+ years of experience</strong> at Mack Pharmatech Pvt. Ltd. and currently pursuing <strong class="text-white font-semibold">MCA</strong>, working at the intersection of
+            <span class="text-sky-300">PLC, Panel 800 (T4/T7) &amp; Weintek HMI systems</span>,
+            <span class="text-emerald-300">DAAS/STHIR software &amp; SOP validation</span>, and
+            <span class="text-slate-100">Python &amp; MySQL application development</span>.
+          </p>
+
+          <!-- Key Technical Pillars Strip -->
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10 font-mono text-xs text-slate-300">Mitsubishi FX5U &amp; MicroLogix 1400</span>
+            <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10 font-mono text-xs text-slate-300">AB Panel 800 (T4 / T7) &amp; Weintek HMI</span>
+            <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10 font-mono text-xs text-slate-300">DAAS / STHIR &amp; SOPs</span>
+            <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10 font-mono text-xs text-slate-300">Python &amp; MySQL</span>
+          </div>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#projects"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-sky-500 to-cyan-400 hover:from-sky-400 hover:to-cyan-300 text-slate-950 font-semibold text-sm transition shadow-lg shadow-sky-500/25">
+              <span>Explore My Work</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+
+            <button type="button" onclick="downloadResumeFile()"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold text-sm transition">
+              <i data-lucide="download" class="w-4 h-4 text-sky-400"></i>
+              <span>Download Resume</span>
+            </button>
+          </div>
+
+          <!-- Secondary Links -->
+          <div class="flex flex-wrap items-center gap-6 pt-2 text-sm text-slate-400">
+            <a href="#contact" class="inline-flex items-center gap-1.5 hover:text-sky-400 transition">
+              <i data-lucide="mail" class="w-4 h-4 text-sky-400"></i>
+              <span>Contact Me</span>
+            </a>
+            <a href="#services" class="inline-flex items-center gap-1.5 hover:text-emerald-400 transition">
+              <i data-lucide="handshake" class="w-4 h-4 text-emerald-400"></i>
+              <span>Let's Collaborate</span>
+            </a>
+            <a href="https://www.linkedin.com/in/dawkharpratik?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 hover:text-white transition">
+              <i data-lucide="linkedin" class="w-4 h-4 text-sky-400"></i>
+              <span>LinkedIn Profile</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Portrait Frame + Live Industrial Telemetry Visual -->
+        <div class="lg:col-span-5">
+          <div class="relative mx-auto max-w-md">
+            <!-- Soft Ambient Aura -->
+            <div class="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-sky-500/25 via-emerald-500/15 to-transparent blur-2xl"></div>
+
+            <!-- Main Portrait Card -->
+            <div class="relative glass-panel rounded-3xl p-4 sm:p-5 border border-white/15 shadow-2xl">
+              <div class="relative rounded-2xl overflow-hidden bg-slate-900 aspect-[4/4.6] border border-white/10">
+                <!-- User's Formal Portrait -->
+                <img
+                  src="./img/1st.png"
+                  onerror="this.onerror=null; this.src='./img/2nd.jpeg';"
+                  alt="Pratik Dawkhar — R&D Executive and Software Engineer"
+                  class="w-full h-full object-cover object-top"
+                />
+                <!-- Subtle bottom gradient overlay for legibility -->
+                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-obsidian via-obsidian/70 to-transparent"></div>
+
+                <!-- Overlay Identity Tag -->
+                <div class="absolute bottom-3.5 inset-x-3.5 flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-obsidian/85 backdrop-blur-md border border-white/10">
+                  <div>
+                    <p class="text-xs font-semibold text-white">Pratik Dawkhar</p>
+                    <p class="text-[11px] font-mono text-sky-400">B.Sc. CS • Pursuing MCA • R&amp;D</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-500/30 font-mono text-[10px] text-emerald-300">
+                    INDIA
+                  </span>
+                </div>
+              </div>
+
+              <!-- Subtle AI & Industrial Signal Telemetry Bar -->
+              <div class="mt-4 p-3.5 rounded-2xl bg-obsidian/90 border border-white/10">
+                <div class="flex items-center justify-between text-[11px] font-mono text-slate-400 mb-2">
+                  <span class="flex items-center gap-1.5 text-sky-400">
+                    <i data-lucide="activity" class="w-3.5 h-3.5"></i>
+                    4–20 mA / MC PROTOCOL MONITOR
+                  </span>
+                  <span class="text-emerald-400">SYNCED</span>
+                </div>
+                <svg viewBox="0 0 320 44" class="w-full h-9 overflow-visible" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#38bdf8" />
+                      <stop offset="100%" stop-color="#10b981" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M0,24 L35,24 L45,10 L55,36 L65,18 L75,24 L125,24 L135,8 L145,38 L155,20 L165,24 L225,24 L235,12 L245,34 L255,24 L320,24"
+                    fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" />
+                  <path class="signal-path" d="M0,24 L35,24 L45,10 L55,36 L65,18 L75,24 L125,24 L135,8 L145,38 L155,20 L165,24 L225,24 L235,12 L245,34 L255,24 L320,24"
+                    fill="none" stroke="url(#waveGrad)" stroke-width="2.2" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Floating Badge Top-Left -->
+            <div class="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-xl glass-panel border border-sky-400/30 shadow-lg absolute -left-6 top-8 animate-float">
+              <i data-lucide="cpu" class="w-4 h-4 text-sky-400"></i>
+              <span class="font-mono text-xs text-slate-200">FX5U / MicroLogix</span>
+            </div>
+
+            <!-- Floating Badge Bottom-Right -->
+            <div class="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-xl glass-panel border border-emerald-400/30 shadow-lg absolute -right-5 bottom-28">
+              <i data-lucide="database" class="w-4 h-4 text-emerald-400"></i>
+              <span class="font-mono text-xs text-slate-200">Python + MySQL</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. ABOUT ME — BENTO PROFESSIONAL PROFILE -->
+    <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 border-t border-white/5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-sky-400 mb-2">01 / Professional Profile</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Automation &amp; Software Engineering</h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md">
+          Grounded in Computer Science fundamentals and daily industrial R&amp;D execution.
+        </p>
+      </div>
+
+      <!-- Bento Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
+
+        <!-- Card 1: Engineering Narrative + Workspace Image -->
+        <div class="md:col-span-8 glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
+            <div class="sm:col-span-7 space-y-4">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-sky-500/10 text-sky-300 font-mono text-xs">
+                <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+                <span>Engineering Approach</span>
+              </div>
+              <h3 class="font-display font-bold text-xl sm:text-2xl text-white">
+                Structured Troubleshooting, Reliable Integration &amp; Continuous Improvement
+              </h3>
+              <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                With a B.Sc. in Computer Science (C.M.C.S., 2025), currently pursuing <strong class="text-white">MCA</strong>, and <strong class="text-white">1.5+ years</strong> of R&amp;D experience at <strong class="text-white">Mack Pharmatech Pvt. Ltd.</strong>, I focus on making industrial chambers, PLC controllers, HMI panels, and DAAS software work seamlessly together.
+              </p>
+              <p class="text-sm text-slate-400 leading-relaxed">
+                Whether mapping ladder logic from Allen-Bradley MicroLogix 1400 to Mitsubishi FX5U, configuring Allen-Bradley Panel 800 (T4/T7) and Weintek HMIs, diagnosing audit-trail timing in DAAS/STHIR, or building Python + MySQL dashboards, I approach every problem with structured validation and clear SOP documentation.
+              </p>
+            </div>
+
+            <div class="sm:col-span-5">
+              <div class="rounded-2xl overflow-hidden border border-white/10 bg-slate-900 aspect-[4/4.3] relative">
+                <img
+                  src="./img/2nd.jpeg"
+                  onerror="this.onerror=null; this.src='./img/1st.png';"
+                  alt="Pratik Dawkhar at Engineering Workstation"
+                  class="w-full h-full object-cover object-top"
+                />
+                <div class="absolute bottom-2.5 inset-x-2.5 px-3 py-1.5 rounded-lg bg-obsidian/85 backdrop-blur border border-white/10 text-[11px] font-mono text-slate-300">
+                  Software &amp; Automation R&amp;D
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core Focus Pills -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 mt-6 border-t border-white/10">
+            <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
+              <p class="font-mono text-xs text-sky-400">PLC &amp; HMI</p>
+              <p class="text-xs text-slate-300 mt-1">Ladder Logic &amp; I/O Mapping</p>
+            </div>
+            <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
+              <p class="font-mono text-xs text-emerald-400">DAAS / STHIR</p>
+              <p class="text-xs text-slate-300 mt-1">Audit-Trail &amp; Sync Analysis</p>
+            </div>
+            <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
+              <p class="font-mono text-xs text-sky-400">Software Dev</p>
+              <p class="text-xs text-slate-300 mt-1">Python, SQL &amp; Web Tools</p>
+            </div>
+            <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
+              <p class="font-mono text-xs text-emerald-400">Validation</p>
+              <p class="text-xs text-slate-300 mt-1">Service Reports &amp; MOM</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Credentials, Education & Languages -->
+        <div class="md:col-span-4 space-y-5 flex flex-col justify-between">
+          <!-- Academic & Certification Card -->
+          <div class="glass-card rounded-3xl p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs uppercase tracking-wider text-emerald-400">Credentials</span>
+              <i data-lucide="award" class="w-4 h-4 text-emerald-400"></i>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10">
+                <p class="text-xs font-mono text-emerald-400">In Progress • Master of Computer Applications</p>
+                <p class="text-sm font-semibold text-white mt-0.5">Pursuing MCA</p>
+                <p class="text-xs text-slate-400 mt-0.5">Advanced Software &amp; Systems Focus</p>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10">
+                <p class="text-xs font-mono text-sky-400">2025 • B.Sc. Computer Science</p>
+                <p class="text-sm font-semibold text-white mt-0.5">C. M. C. S. College</p>
+                <p class="text-xs text-slate-400 mt-0.5">CGPA: 6.89</p>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <p class="text-xs font-mono text-emerald-400">18 Aug 2023 • Coursera</p>
+                    <p class="text-sm font-semibold text-white mt-0.5">Python Certificate</p>
+                  </div>
+                  <a href="https://coursera.org/verify/profession%20al-cert/K6MDD3BZTALK" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 font-mono text-[11px] transition">
+                    <span>Verify</span>
+                    <i data-lucide="external-link" class="w-3 h-3"></i>
+                  </a>
+                </div>
+                <p class="text-[11px] font-mono text-slate-400 mt-1.5">ID: K6MDD3BZTALK</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Communication & Languages Card -->
+          <div class="glass-card rounded-3xl p-6">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-xs uppercase tracking-wider text-sky-400">Languages &amp; Coordination</span>
+              <i data-lucide="globe" class="w-4 h-4 text-sky-400"></i>
+            </div>
+            <p class="text-xs text-slate-400 mb-3">
+              Direct cross-functional communication with OEMs, developers, and industrial clients in:
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-sky-500/10 border border-sky-500/25 text-xs font-medium text-sky-300">English</span>
+              <span class="px-3 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-xs font-medium text-emerald-300">Hindi</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white/5 border border-white/15 text-xs font-medium text-slate-200">Marathi</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. TECHNICAL EXPERTISE -->
+    <section id="skills" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 border-t border-white/5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-sky-400 mb-2">02 / Technical Stack</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Core Technical Expertise</h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md">
+          Categorized capabilities verified across industrial automation commissioning and software engineering work.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap gap-2 mb-8" id="skill-filter-tabs">
+        <button type="button" data-filter="all" class="skill-tab active px-4 py-2 rounded-xl text-xs font-semibold bg-sky-500 text-slate-950 transition">
+          All Domains
+        </button>
+        <button type="button" data-filter="plc" class="skill-tab px-4 py-2 rounded-xl text-xs font-medium bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10 transition">
+          PLC &amp; Automation
+        </button>
+        <button type="button" data-filter="hmi" class="skill-tab px-4 py-2 rounded-xl text-xs font-medium bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10 transition">
+          HMI &amp; Protocols
+        </button>
+        <button type="button" data-filter="software" class="skill-tab px-4 py-2 rounded-xl text-xs font-medium bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10 transition">
+          Software &amp; Web
+        </button>
+        <button type="button" data-filter="database" class="skill-tab px-4 py-2 rounded-xl text-xs font-medium bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10 transition">
+          Database &amp; Systems
+        </button>
+        <button type="button" data-filter="engineering" class="skill-tab px-4 py-2 rounded-xl text-xs font-medium bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10 transition">
+          R&amp;D Engineering
+        </button>
+      </div>
+
+      <!-- Skills Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="skills-grid">
+
+        <!-- Category 1: PLC & Automation -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-category="plc">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400">
+              <i data-lucide="cpu" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-base text-white">PLC &amp; Industrial Automation</h3>
+              <p class="font-mono text-[11px] text-slate-400">Control Logic &amp; Field Signals</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Allen-Bradley MicroLogix 1400</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Mitsubishi FX5U</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Ladder Logic Concepts</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">I/O Address Mapping</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">PID &amp; Scaling Concepts</span>
+            <span class="px-2.5 py-1 rounded-lg bg-sky-500/10 border border-sky-500/25 text-xs text-sky-300">4–20 mA Analog Signals</span>
+          </div>
+        </div>
+
+        <!-- Category 2: HMI & Industrial Communication -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-category="hmi">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+              <i data-lucide="monitor-smartphone" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-base text-white">HMI &amp; Communication</h3>
+              <p class="font-mono text-[11px] text-slate-400">Operator Panels, Serial &amp; Ethernet</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-sky-500/10 border border-sky-500/25 text-xs text-sky-300">AB Panel 800 (T4 &amp; T7)</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">AB Serial &amp; Ethernet Comms</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Weintek MT-Series HMI</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">MC Protocol</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Modbus Concepts</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">RS-232 / COM1</span>
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/25 text-xs text-emerald-300">Serial Parameter Config</span>
+          </div>
+        </div>
+
+        <!-- Category 3: Software & Web Development -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-category="software">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400">
+              <i data-lucide="code-2" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-base text-white">Software &amp; Web Technologies</h3>
+              <p class="font-mono text-[11px] text-slate-400">Application &amp; Interface Engineering</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-sky-500/10 border border-sky-500/25 text-xs text-sky-300">Python</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">C</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Java</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">PHP</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">HTML5 &amp; CSS3</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Category 4: Database & Systems -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-category="database">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+              <i data-lucide="database" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-base text-white">Database &amp; OS Systems</h3>
+              <p class="font-mono text-[11px] text-slate-400">Structured Storage &amp; Diagnostics</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/25 text-xs text-emerald-300">MySQL</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">SQL Queries &amp; Schema</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Database-Driven Apps</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Linux Basics</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">DAAS / STHIR Data Retrieval</span>
+          </div>
+        </div>
+
+        <!-- Category 5: R&D Engineering & Validation -->
+        <div class="skill-card glass-card rounded-2xl p-6 md:col-span-2" data-category="engineering">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400">
+              <i data-lucide="file-check-2" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-base text-white">R&amp;D Engineering, Validation &amp; Documentation</h3>
+              <p class="font-mono text-[11px] text-slate-400">SOPs, Test Cases, QC &amp; Support Enablement</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/25 text-xs text-emerald-300">SOP Creation from Eng. Docs</span>
+            <span class="px-2.5 py-1 rounded-lg bg-sky-500/10 border border-sky-500/25 text-xs text-sky-300">New Product / Feature Test Cases</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">QC &amp; Support Team Walkthroughs</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Technical Documentation</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Service Reports</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Minutes of Meeting (MOM)</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Technical Justifications</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Test Observations</span>
+            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200">Validation Support</span>
+            <span class="px-2.5 py-1 rounded-lg bg-sky-500/10 border border-sky-500/25 text-xs text-sky-300">OEM &amp; Customer Coordination</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. PROJECT SHOWCASE -->
+    <section id="projects" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 border-t border-white/5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-400 mb-2">03 / Selected Engineering Work</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Projects &amp; Technical Contributions</h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md">
+          Click any project card to inspect the problem statement, architecture, technical scope, and documented outcomes.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="projects-grid">
+        <!-- Rendered dynamically by JS for synchronized Case Study modals & Ctrl+K search -->
+      </div>
+    </section>
+
+    <!-- 8. RESEARCH & DEVELOPMENT (R&D) LAB SECTION -->
+    <section id="rnd" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 border-t border-white/5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-sky-400 mb-2">04 / R&amp;D Lab &amp; Engineering Investigations</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Experimental &amp; Diagnostic Methodology</h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md">
+          How I investigate system anomalies, validate industrial hardware transitions, and engineer repeatable solutions.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Investigation 1 -->
+        <article class="glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between border-l-2 border-l-sky-400">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-sky-400 mb-3">
+              <span>R&amp;D LOG // 01</span>
+              <span>DEVICE EXPANSION &amp; BIOMETRICS</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-3">
+              New Device Connectivity, Future Expansion &amp; Biometric Integration
+            </h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">
+              Evaluated new device connectivity paths for future system expansion and worked on configuring new biometric units—including technical discussions with vendors—alongside DAAS/STHIR event and audit-trail clock synchronization.
+            </p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-obsidian/80 border border-white/10 space-y-1.5">
+            <p class="font-mono text-[11px] text-emerald-400">Engineering Focus:</p>
+            <p class="text-xs text-slate-400">Vendor coordination, modular future-ready I/O &amp; device connectivity, and audit-trail time alignment.</p>
+          </div>
+        </article>
+
+        <!-- Investigation 2 -->
+        <article class="glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between border-l-2 border-l-emerald-400">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-emerald-400 mb-3">
+              <span>R&amp;D LOG // 02</span>
+              <span>LUX &amp; UV SENSORS</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-3">
+              LUX &amp; UV Sensor Integration &amp; Reading Acquisition
+            </h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">
+              Integrated LUX and UV sensors with existing monitoring/chamber systems to capture accurate light and ultraviolet intensity readings and verify signal/data acquisition behavior.
+            </p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-obsidian/80 border border-white/10 space-y-1.5">
+            <p class="font-mono text-[11px] text-sky-400">Engineering Focus:</p>
+            <p class="text-xs text-slate-400">Sensor-to-system integration, stable LUX/UV reading acquisition, and verification test logs.</p>
+          </div>
+        </article>
+
+        <!-- Investigation 3 -->
+        <article class="glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between border-l-2 border-l-cyan-400">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-cyan-400 mb-3">
+              <span>R&amp;D LOG // 03</span>
+              <span>HMI &amp; PLC MIGRATION</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-3">
+              Panel 800 (T4/T7), Weintek HMI &amp; MicroLogix-to-FX5U Mapping
+            </h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">
+              Tested serial and Ethernet HMI communication on Allen-Bradley Panel 800 T4 and T7 panels and Weintek MT-series HMIs, paired with 4–20 mA analog scaling and MicroLogix 1400 to FX5U ladder mapping.
+            </p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-obsidian/80 border border-white/10 space-y-1.5">
+            <p class="font-mono text-[11px] text-emerald-400">Engineering Focus:</p>
+            <p class="text-xs text-slate-400">Serial/Ethernet link stability, 4–20 mA channel scaling, and SOP/test-case handover for QC &amp; support.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. EXPERIENCE & EDUCATION TIMELINE -->
+    <section id="experience" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 border-t border-white/5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-400 mb-2">05 / Career &amp; Academic Trajectory</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Experience &amp; Education</h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md">
+          Chronological record of R&amp;D engineering roles, internships, and Computer Science education.
+        </p>
+      </div>
+
+      <div class="relative pl-6 sm:pl-8 border-l border-white/15 space-y-8 max-w-4xl">
+
+        <!-- Role 1: Current Role -->
+        <div class="relative">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-sky-400 ring-4 ring-obsidian"></span>
+          <div class="glass-card rounded-3xl p-6 sm:p-7">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <span class="inline-block px-2.5 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 font-mono text-xs mb-2">Current Role • 1.5+ Years</span>
+                <h3 class="font-display font-bold text-xl text-white">R&amp;D Executive</h3>
+                <p class="text-sm font-medium text-sky-400">Mack Pharmatech Pvt. Ltd.</p>
+              </div>
+              <span class="font-mono text-xs text-slate-400 px-3 py-1 rounded-lg bg-white/5 border border-white/10">Industrial Automation &amp; DAAS</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-300 mt-4">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-sky-400 shrink-0 mt-0.5"></i>
+                <span>Support R&amp;D activities involving industrial automation systems, environmental chamber controls, PLCs, HMIs, and DAAS software.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-sky-400 shrink-0 mt-0.5"></i>
+                <span>Lead DAAS/STHIR software investigations, event and audit-trail troubleshooting, data retrieval, reporting, and structured system observations.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-sky-400 shrink-0 mt-0.5"></i>
+                <span>Coordinate PLC/HMI development and modernization activities, including migration planning from Allen-Bradley MicroLogix 1400 to Mitsubishi FX5U.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-sky-400 shrink-0 mt-0.5"></i>
+                <span>Work with Allen-Bradley Panel 800 (T4 and T7 models) via Serial and Ethernet communication, Weintek MT-series HMIs, RS-232/MC Protocol, and 4–20 mA analog signals for temperature/humidity applications.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-sky-400 shrink-0 mt-0.5"></i>
+                <span>Execute test cases for newly introduced products/features, explain workflows and test observations to QC and support teams, create Standard Operating Procedures (SOPs) from engineering documentation, and coordinate with vendors, OEMs, and customers.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education 0: Pursuing MCA -->
+        <div class="relative">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-sky-400 ring-4 ring-obsidian"></span>
+          <div class="glass-card rounded-3xl p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-lg text-white">Master of Computer Applications (MCA)</h3>
+                <p class="text-sm text-sky-400">Currently Pursuing</p>
+              </div>
+              <div class="text-right">
+                <span class="font-mono text-xs text-emerald-400 block">In Progress</span>
+                <span class="font-mono text-xs text-slate-400">Postgraduate Computing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education 1: Bachelor of Computer Science -->
+        <div class="relative">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-emerald-400 ring-4 ring-obsidian"></span>
+          <div class="glass-card rounded-3xl p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-lg text-white">Bachelor of Computer Science</h3>
+                <p class="text-sm text-slate-300">C. M. C. S. College</p>
+              </div>
+              <div class="text-right">
+                <span class="font-mono text-xs text-emerald-400 block">Graduated 2025</span>
+                <span class="font-mono text-xs text-slate-400">CGPA: 6.89</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 2: CodSoft Internship -->
+        <div class="relative">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-sky-400 ring-4 ring-obsidian"></span>
+          <div class="glass-card rounded-3xl p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <div>
+                <h3 class="font-display font-bold text-lg text-white">Python Programmer Intern</h3>
+                <p class="text-sm text-sky-400">CodSoft</p>
+              </div>
+              <span class="font-mono text-xs text-slate-400 px-3 py-1 rounded-lg bg-white/5 border border-white/10">05 Jan 2024 – 05 Feb 2024</span>
+            </div>
+            <p class="text-sm text-slate-300">
+              Completed an intensive four-week software development internship focused on building, testing, and debugging assigned Python programming projects and modular utilities.
+            </p>
+          </div>
+        </div>
+
+        <!-- Certification: Coursera -->
+        <div class="relative">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-emerald-400 ring-4 ring-obsidian"></span>
+          <div class="glass-card rounded-3xl p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-lg text-white">Python Certification</h3>
+                <p class="text-sm text-slate-300">Coursera • Credential ID: <span class="font-mono text-xs text-sky-300">K6MDD3BZTALK</span></p>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="font-mono text-xs text-slate-400">18 August 2023</span>
+                <a href="https://coursera.org/verify/profession%20al-cert/K6MDD3BZTALK" target="_blank" rel="noopener noreferrer"
+                  class="px-3 py-1.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 font-mono text-xs transition">
+                  Verify Credential
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Schooling: HSC & SSC -->
+        <div class="relative">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-500 ring-4 ring-obsidian"></span>
+          <div class="glass-card rounded-3xl p-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <p class="font-mono text-xs text-slate-400">2021 • HSC (Higher Secondary)</p>
+              <p class="font-semibold text-sm text-white mt-0.5">New English School and Junior College, Baragaon Pimpri</p>
+              <p class="font-mono text-xs text-sky-400 mt-1">Score: 67.5%</p>
+            </div>
+            <div>
+              <p class="font-mono text-xs text-slate-400">2019 • SSC (Secondary School)</p>
+              <p class="font-semibold text-sm text-white mt-0.5">New English School and Junior College, Baragaon Pimpri</p>
+              <p class="font-mono text-xs text-emerald-400 mt-1">Score: 57.5%</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 10. FREELANCE SERVICES & COLLABORATION WORKFLOW -->
+    <section id="services" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 border-t border-white/5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-sky-400 mb-2">06 / Consulting &amp; Freelance</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Engineering Services &amp; Collaboration</h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md">
+          Available for technical consulting, custom software tools, and industrial automation documentation or integration support.
+        </p>
+      </div>
+
+      <!-- 4 Core Services -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+        <div class="glass-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center mb-4">
+            <i data-lucide="settings-2" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-display font-bold text-base text-white mb-2">PLC &amp; HMI Consulting</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Address mapping, Mitsubishi FX5U &amp; MicroLogix migration planning, Weintek HMI screens, and RS-232/Modbus configuration.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
+            <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-display font-bold text-base text-white mb-2">Custom Web &amp; Dashboards</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Role-based internal portals, responsive web applications, and reporting interfaces built with Python, PHP, JavaScript, and MySQL.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center mb-4">
+            <i data-lucide="database-zap" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-display font-bold text-base text-white mb-2">Database &amp; Data Utilities</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Structured MySQL schema design, log/audit-trail retrieval scripts, and automated reporting tools for engineering workflows.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
+            <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-display font-bold text-base text-white mb-2">Technical Documentation</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Validation test observations, SOPs, service reports, technical justifications, and clear OEM/client engineering specifications.
+          </p>
+        </div>
+      </div>
+
+      <!-- 6-Step Collaboration Workflow -->
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-white/10">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+          <h3 class="font-display font-bold text-lg text-white">Structured 6-Step Engagement Workflow</h3>
+          <span class="font-mono text-xs text-sky-400">Transparent Execution</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+          <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10">
+            <span class="font-mono text-xs text-sky-400">01</span>
+            <p class="font-semibold text-sm text-white mt-1">Initial Discussion</p>
+            <p class="text-[11px] text-slate-400 mt-1">Scope, goals &amp; system context.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10">
+            <span class="font-mono text-xs text-sky-400">02</span>
+            <p class="font-semibold text-sm text-white mt-1">Requirement Analysis</p>
+            <p class="text-[11px] text-slate-400 mt-1">I/O, protocol &amp; data mapping.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10">
+            <span class="font-mono text-xs text-emerald-400">03</span>
+            <p class="font-semibold text-sm text-white mt-1">Planning &amp; Design</p>
+            <p class="text-[11px] text-slate-400 mt-1">Architecture &amp; UI/logic blueprint.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10">
+            <span class="font-mono text-xs text-emerald-400">04</span>
+            <p class="font-semibold text-sm text-white mt-1">Development</p>
+            <p class="text-[11px] text-slate-400 mt-1">Clean code &amp; control logic build.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10">
+            <span class="font-mono text-xs text-sky-400">05</span>
+            <p class="font-semibold text-sm text-white mt-1">Testing &amp; Validation</p>
+            <p class="text-[11px] text-slate-400 mt-1">Edge cases &amp; observation logs.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10">
+            <span class="font-mono text-xs text-emerald-400">06</span>
+            <p class="font-semibold text-sm text-white mt-1">Delivery &amp; Support</p>
+            <p class="text-[11px] text-slate-400 mt-1">Handover, docs &amp; stability care.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. RESUME PREVIEW & DIRECT DOWNLOAD SECTION -->
+    <section id="resume" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 border-t border-white/5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-400 mb-2">07 / Curriculum Vitae</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Verified Resume &amp; Direct Download</h2>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <button type="button" onclick="downloadResumeFile()"
+            class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-sky-500 to-emerald-400 hover:from-sky-400 hover:to-emerald-300 text-slate-950 font-bold text-sm transition shadow-lg shadow-sky-500/20">
+            <i data-lucide="download" class="w-4 h-4"></i>
+            <span>Download Resume (.PDF)</span>
+          </button>
+          <!-- <button type="button" onclick="window.print()"
+            class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold text-sm transition">
+            <i data-lucide="printer" class="w-4 h-4 text-sky-400"></i>
+            <span>Save as PDF</span>
+          </button> -->
+        </div>
+      </div>
+
+      <!-- Authentic Formatted Resume Sheet -->
+      <div id="printable-resume-sheet" class="glass-panel rounded-3xl p-6 sm:p-10 border border-white/15 max-w-5xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-white/10">
+          <div>
+            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white tracking-tight">PRATIK DAWKHAR</h3>
+            <p class="text-sm text-sky-400 font-medium mt-1">
+              R&amp;D Executive | Industrial Automation | PLC &amp; HMI | DAAS Software | Python &amp; Database Development
+            </p>
+          </div>
+          <div class="text-xs font-mono text-slate-300 space-y-1 sm:text-right">
+            <p>dawkharpratik2002@gmail.com</p>
+            <p>+91 7448221267</p>
+            <p class="text-sky-400">linkedin.com/in/pratik-dawkhar-803629257</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pt-6 text-sm">
+          <div class="md:col-span-8 space-y-6">
+            <div>
+              <h4 class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-2">Professional Summary</h4>
+              <p class="text-slate-300 leading-relaxed text-xs sm:text-sm">
+                R&amp;D professional with a Bachelor's degree in Computer Science and practical experience supporting industrial automation, PLC/HMI development, DAAS software, troubleshooting, and software tools. Experienced in working with Allen-Bradley MicroLogix and Mitsubishi FX5U platforms, Weintek HMIs, Modbus/MC communication, analog 4–20 mA signals, Python, SQL/MySQL, and technical documentation.
+              </p>
+            </div>
+
+            <div>
+              <h4 class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-2">Experience Highlights</h4>
+              <p class="font-semibold text-white">R&amp;D Executive — Mack Pharmatech Pvt. Ltd. <span class="font-mono text-xs text-emerald-400 ml-2">(Current Role)</span></p>
+              <ul class="list-disc list-inside text-xs sm:text-sm text-slate-300 space-y-1.5 mt-2">
+                <li>Industrial automation systems, chamber controls, PLC, HMIs, and DAAS/STHIR software investigations.</li>
+                <li>Migration planning from Allen-Bradley MicroLogix 1400 to Mitsubishi FX5U across Main, Output, Process, Scaling, PID, Sensor Selection, and Dual SG blocks.</li>
+                <li>Weintek MT-series HMI configuration, MC Protocol, RS-232/COM1, and 4–20 mA analog sensor integration.</li>
+                <li>Service reports, MOM, technical justifications, validation observations, and customer/OEM coordination.</li>
+              </ul>
+              <p class="font-semibold text-white mt-4">Python Programmer Intern — CodSoft <span class="font-mono text-xs text-slate-400 ml-2">(05 Jan 2024 – 05 Feb 2024)</span></p>
+            </div>
+          </div>
+
+          <div class="md:col-span-4 space-y-5 border-t md:border-t-0 md:border-l border-white/10 pt-5 md:pt-0 md:pl-6">
+            <div>
+              <h4 class="font-mono text-xs uppercase tracking-wider text-emerald-400 mb-2">Core Skills</h4>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                <strong>PLC/HMI:</strong> MicroLogix 1400, Mitsubishi FX5U, Weintek MT-Series, Ladder Logic, PID/Scaling, 4–20 mA, RS-232, MC Protocol, Modbus.<br/>
+                <strong>Code/DB:</strong> Python, C, Java, PHP, HTML, CSS, JavaScript, SQL, MySQL, Linux Basics.
+              </p>
+            </div>
+
+            <div>
+              <h4 class="font-mono text-xs uppercase tracking-wider text-emerald-400 mb-2">Education</h4>
+              <p class="text-xs text-slate-300">
+                <strong class="text-white">B.Sc. Computer Science</strong><br/>C.M.C.S. | 2025 | CGPA: 6.89<br/><br/>
+                <strong class="text-white">HSC (2021):</strong> 67.5%<br/>
+                <strong class="text-white">SSC (2019):</strong> 57.5%
+              </p>
+            </div>
+
+            <div>
+              <h4 class="font-mono text-xs uppercase tracking-wider text-emerald-400 mb-2">Languages</h4>
+              <p class="text-xs text-slate-300">English • Hindi • Marathi</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. CONTACT & COLLABORATION SECTION -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 border-t border-white/5">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+        <!-- Left Contact Channels -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-widest text-sky-400 mb-2">08 / Connect</p>
+            <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Let's Discuss Engineering, R&amp;D, or Hiring</h2>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Reach out directly for R&amp;D and automation roles, software engineering opportunities, freelance dashboard/web builds, or technical collaboration.
+            </p>
+          </div>
+
+          <div class="space-y-3.5">
+            <!-- Email Card -->
+            <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+              <a href="mailto:dawkharpratik2002@gmail.com" class="flex items-center gap-3.5 min-w-0">
+                <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div class="truncate">
+                  <p class="font-mono text-[11px] text-slate-400">EMAIL</p>
+                  <p class="text-sm font-semibold text-white truncate">dawkharpratik2002@gmail.com</p>
+                </div>
+              </a>
+              <button type="button" onclick="copyText('dawkharpratik2002@gmail.com', 'Email address')"
+                class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-xs font-mono text-slate-300 shrink-0 transition">
+                Copy
+              </button>
+            </div>
+
+            <!-- Phone Card -->
+            <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+              <a href="tel:+917448221267" class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <p class="font-mono text-[11px] text-slate-400">PHONE / WHATSAPP</p>
+                  <p class="text-sm font-semibold text-white">+91 7448221267</p>
+                </div>
+              </a>
+              <button type="button" onclick="copyText('+91 7448221267', 'Phone number')"
+                class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-xs font-mono text-slate-300 shrink-0 transition">
+                Copy
+              </button>
+            </div>
+
+         <!-- LinkedIn Card -->
+<a href="https://www.linkedin.com/in/dawkharpratik?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+  class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+  <div class="flex items-center gap-3.5">
+    <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0">
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+      </svg>
+    </div>
+    <div>
+      <p class="font-mono text-[11px] text-slate-400">LINKEDIN</p>
+      <p class="text-sm font-semibold text-white">linkedin.com/in/dawkharpratik</p>
+    </div>
+  </div>
+  <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400"></i>
+</a>
+
+<!-- Instagram Card -->
+<a href="https://www.instagram.com/papubhahi?utm_source=qr&fqnt=MXVweHF4YjlmOHE3ag%3D%3D" target="_blank" rel="noopener noreferrer"
+  class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+  <div class="flex items-center gap-3.5">
+    <div class="w-10 h-10 rounded-xl bg-pink-500/15 text-pink-400 flex items-center justify-center shrink-0">
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2A5.8 5.8 0 0 1 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2M7.6 4A3.6 3.6 0 0 0 4 7.6V16.4C4 18.39 5.61 20 7.6 20H16.4A3.6 3.6 0 0 0 20 16.4V7.6C20 5.61 18.39 4 16.4 4H7.6M17.25 5.5A1.25 1.25 0 0 1 18.5 6.75A1.25 1.25 0 0 1 17.25 8A1.25 1.25 0 0 1 16 6.75A1.25 1.25 0 0 1 17.25 5.5M12 7A5 5 0 0 1 17 12A5 5 0 0 1 12 17A5 5 0 0 1 7 12A5 5 0 0 1 12 7M12 9A3 3 0 0 0 9 12A3 3 0 0 0 12 15A3 3 0 0 0 15 12A3 3 0 0 0 12 9Z"/>
+      </svg>
+    </div>
+    <div>
+      <p class="font-mono text-[11px] text-slate-400">INSTAGRAM</p>
+      <p class="text-sm font-semibold text-white">@papubhahi</p>
+    </div>
+  </div>
+  <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400"></i>
+</a>
+          </div>
+        </div>
+
+        <!-- Right Interactive Contact Form -->
+        <div class="lg:col-span-7">
+          <form id="contact-form" class="glass-panel rounded-3xl p-6 sm:p-8 border border-white/10 space-y-5" novalidate>
+            <div class="flex items-center justify-between">
+              <h3 class="font-display font-bold text-xl text-white">Send a Direct Inquiry</h3>
+              <span class="font-mono text-xs text-emerald-400">Direct Mail Dispatch</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="sender-name" class="block text-xs font-mono text-slate-400 uppercase mb-1.5">Your Name *</label>
+                <input type="text" id="sender-name" required placeholder="e.g., Rohan Kulkarni"
+                  class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 transition" />
+              </div>
+              <div>
+                <label for="sender-email" class="block text-xs font-mono text-slate-400 uppercase mb-1.5">Your Email *</label>
+                <input type="email" id="sender-email" required placeholder="you@company.com"
+                  class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 transition" />
+              </div>
+            </div>
+
+            <div>
+              <label for="inquiry-purpose" class="block text-xs font-mono text-slate-400 uppercase mb-1.5">Purpose of Contact</label>
+              <select id="inquiry-purpose"
+                class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-white/10 text-sm text-white focus:outline-none focus:border-sky-400 transition">
+                <option value="Full-Time Role / Recruitment">Full-Time Role / Recruitment (R&amp;D / Automation / Software)</option>
+                <option value="Freelance Web or Dashboard Project">Freelance Web, Python, or MySQL Dashboard Project</option>
+                <option value="PLC / HMI / Automation Consulting">PLC / HMI / Industrial Automation Consulting</option>
+                <option value="Research & Technical Collaboration">Research &amp; Technical Collaboration</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="sender-message" class="block text-xs font-mono text-slate-400 uppercase mb-1.5">Project or Role Details *</label>
+              <textarea id="sender-message" rows="4" required placeholder="Share details about your role, automation requirement, or software project..."
+                class="w-full px-4 py-3 rounded-xl bg-obsidian/90 border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 transition"></textarea>
+            </div>
+
+            <div id="form-feedback" class="hidden p-3.5 rounded-xl text-xs font-medium"></div>
+
+            <button type="submit"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-gradient-to-r from-sky-500 to-cyan-400 hover:from-sky-400 hover:to-cyan-300 text-slate-950 font-bold text-sm transition shadow-lg shadow-sky-500/20">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Compose &amp; Send Message</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="relative z-10 border-t border-white/10 bg-obsidian/90 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div class="flex items-center gap-2">
+        <span class="font-display font-bold text-white">Pratik Dawkhar</span>
+        <span>•</span>
+        <span>R&amp;D Executive &amp; Automation Software Engineer</span>
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="#top" class="hover:text-sky-400 transition">Back to Top</a>
+        <a href="https://www.linkedin.com/in/dawkharpratik?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a>
+        <a href="https://www.instagram.com/papubhahi?utm_source=qr&fqnt=MXVweHF4YjlmOHE3ag%3D%3D" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition">Instagram (@papubhahi)</a>
+        <a href="mailto:dawkharpratik2002@gmail.com" class="hover:text-white transition">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 4. COMMAND PALETTE SEARCH MODAL (Ctrl+K / Cmd+K) -->
+  <div id="command-modal" class="fixed inset-0 z-50 hidden items-start justify-center pt-16 sm:pt-24 px-4 bg-black/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Portfolio Command Search">
+    <div class="w-full max-w-2xl rounded-2xl bg-[#0b111e] border border-white/15 shadow-2xl overflow-hidden">
+      <!-- Search Header -->
+      <div class="flex items-center gap-3 px-4 py-3.5 border-b border-white/10">
+        <i data-lucide="search" class="w-5 h-5 text-sky-400 shrink-0"></i>
+        <input type="text" id="command-input" placeholder="Search projects, PLC skills, DAAS, Python, experience, contact..."
+          class="w-full bg-transparent text-sm sm:text-base text-white placeholder-slate-400 focus:outline-none" autocomplete="off" />
+        <button type="button" id="close-search-btn" class="px-2 py-1 rounded-lg bg-white/5 hover:bg-white/10 font-mono text-[11px] text-slate-400">
+          ESC
+        </button>
+      </div>
+
+      <!-- Suggested Quick Tags -->
+      <div class="px-4 py-2.5 bg-white/[0.02] border-b border-white/5 flex flex-wrap items-center gap-2 text-[11px]">
+        <span class="font-mono text-slate-500">Quick Filters:</span>
+        <button type="button" class="quick-query px-2 py-0.5 rounded bg-white/5 hover:bg-sky-500/20 text-slate-300 hover:text-sky-300 transition" data-q="FX5U">Mitsubishi FX5U</button>
+        <button type="button" class="quick-query px-2 py-0.5 rounded bg-white/5 hover:bg-sky-500/20 text-slate-300 hover:text-sky-300 transition" data-q="DAAS">DAAS / STHIR</button>
+        <button type="button" class="quick-query px-2 py-0.5 rounded bg-white/5 hover:bg-sky-500/20 text-slate-300 hover:text-sky-300 transition" data-q="Python">Python &amp; MySQL</button>
+        <button type="button" class="quick-query px-2 py-0.5 rounded bg-white/5 hover:bg-sky-500/20 text-slate-300 hover:text-sky-300 transition" data-q="Weintek">Weintek HMI</button>
+        <button type="button" class="quick-query px-2 py-0.5 rounded bg-white/5 hover:bg-sky-500/20 text-slate-300 hover:text-sky-300 transition" data-q="Resume">Resume</button>
+      </div>
+
+      <!-- Results List -->
+      <div id="command-results" class="max-h-80 overflow-y-auto divide-y divide-white/5 p-2">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Footer -->
+      <div class="px-4 py-2.5 bg-obsidian/90 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-400">
+        <span>Instant Portfolio Index • ↑↓ Navigate • Enter to Open</span>
+        <span class="text-sky-400">Pratik Dawkhar</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CASE STUDY DETAIL MODAL -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true">
+    <div class="w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-3xl bg-[#0b111e] border border-white/15 p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 pb-5 border-b border-white/10">
+        <div>
+          <span id="modal-category" class="font-mono text-xs text-sky-400 uppercase tracking-wider"></span>
+          <h3 id="modal-title" class="font-display font-bold text-xl sm:text-2xl text-white mt-1"></h3>
+        </div>
+        <button type="button" id="close-project-modal" class="p-2 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="modal-body" class="pt-6 space-y-5 text-sm text-slate-300 leading-relaxed">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 border border-sky-400/40 text-xs font-medium text-white shadow-xl">
+    <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toast-message">Copied!</span>
+  </div>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // ---------------------------------------------------------
+    // 1. AUTHENTIC PROJECT DATA (Grounded in Pratik's Resume & R&D Work)
+    // ---------------------------------------------------------
+    const projectsData = [
+      {
+        id: 'plc-modernization',
+        category: 'Industrial Automation • PLC Migration',
+        title: 'PLC Modernization: MicroLogix 1400 to Mitsubishi FX5U',
+        shortDesc: 'End-to-end conversion planning, ladder logic section mapping, and register verification from Allen-Bradley MicroLogix 1400 B to Mitsubishi FX5U.',
+        problem: 'Legacy chamber control logic running on Allen-Bradley MicroLogix 1400 B needed structured migration to the modern Mitsubishi FX5U platform without losing process accuracy, PID behavior, or sensor fail-safes.',
+        solution: 'Deconstructed the legacy program into functional modules—Main, Output, Process, Scaling, PID, Sensor Selection, and Dual SG—and built comprehensive I/O and data register equivalence maps for Mitsubishi FX5U.',
+        tech: ['Allen-Bradley MicroLogix 1400', 'Mitsubishi FX5U', 'Ladder Logic', 'PID & Scaling', 'I/O Mapping'],
+        functionality: [
+          'Structured translation across 7 core ladder blocks (Main, Output, Process, Scaling, PID, Sensor Selection, Dual SG).',
+          'Exact address mapping between MicroLogix data files and FX5U D/M device registers.',
+          'Conversion verification checklists to validate chamber operational states.'
+        ],
+        contribution: 'Led conversion planning, technical register mapping, ladder logic analysis, verification test cases, and SOP/documentation support during R&D modernization.',
+        results: 'Established a verified, repeatable migration blueprint minimizing commissioning risks and preserving chamber control integrity.'
+      },
+      {
+        id: 'daas-sthir-support',
+        category: 'R&D Diagnostics • DAAS / STHIR Software',
+        title: 'DAAS / STHIR Software Support, Biometrics & SOP Validation',
+        shortDesc: 'Root-cause investigation of event processing, audit-trail timing, biometric clock synchronization, LUX/UV sensor readings, test cases, and SOP creation.',
+        problem: 'Industrial environmental chambers require accurate audit-trail logging, synchronized biometric/HMI timestamps, reliable LUX/UV sensor readings, and clear SOPs for QC and support teams.',
+        solution: 'Executed structured test cases on new features and system behaviors, discussed biometric configurations with vendors, integrated LUX & UV readings, and translated engineering findings into SOPs and team walkthroughs.',
+        tech: ['DAAS / STHIR Software', 'Biometric Vendor Sync', 'LUX & UV Integration', 'Test Cases & SOPs', 'QC & Support Handover'],
+        functionality: [
+          'Event processing verification, audit-trail timestamp diagnostics, and biometric clock sync with vendor coordination.',
+          'LUX and UV sensor integration and reading acquisition verification.',
+          'New product/feature test cases, QC/support team explanations, and SOP creation from engineering documentation.'
+        ],
+        contribution: 'Conducted live system observations, coordinated with vendors and QC/support teams, authored test cases and SOPs, and collaborated with developers on software improvements.',
+        results: 'Improved audit-trail reliability, streamlined data/sensor verification, and gave QC and support teams clear operational SOPs.'
+      },
+      {
+        id: 'plc-hmi-integration',
+        category: 'Control Systems • Serial, Ethernet & Analog Telemetry',
+        title: 'AB Panel 800 (T4/T7), Weintek HMI & 4–20 mA Integration',
+        shortDesc: 'Allen-Bradley Panel 800 T4/T7 serial & Ethernet communication, Mitsubishi FX5U & Weintek MT-series HMI setup, and 4–20 mA temperature/humidity input planning.',
+        problem: 'Reliable operator monitoring and environmental chamber control depended on deterministic serial/Ethernet HMI communication and calibrated analog sensor acquisition.',
+        solution: 'Configured Allen-Bradley Panel 800 T4 and T7 communication over Serial and Ethernet alongside Mitsubishi FX5U and Weintek MT-series HMIs (MC Protocol, RS-232/COM1), paired with 4–20 mA analog input scaling.',
+        tech: ['AB Panel 800 (T4 & T7)', 'Serial & Ethernet HMI', 'Mitsubishi FX5U', 'Weintek MT-Series HMI', '4–20 mA Analog'],
+        functionality: [
+          'Serial and Ethernet HMI communication setup on Allen-Bradley Panel 800 T4 and T7 panels.',
+          'Bidirectional PLC-to-HMI register polling on Weintek MT-series over RS-232 / COM1 using MC Protocol.',
+          '4–20 mA analog channel allocation and engineering-unit scaling for temperature & humidity sensors.'
+        ],
+        contribution: 'Configured serial/Ethernet communication parameters, mapped HMI tags to PLC registers, and planned analog input channels.',
+        results: 'Achieved stable real-time telemetry visualization and accurate environmental sensor readings across HMI panels.'
+      },
+      {
+        id: 'python-mysql-dashboard',
+        category: 'Full-Stack Software • Python & MySQL',
+        title: 'Python & MySQL Role-Based Navigation & Dashboard App',
+        shortDesc: 'Database-driven application architecture featuring secure login, role-based navigation, dynamic module routing, and MySQL-backed configuration.',
+        problem: 'Operational teams needed a clean, maintainable software interface capable of enforcing role-based access while presenting structured data modules.',
+        solution: 'Engineered a modular Python and MySQL application featuring authenticated login, role-aware navigation menus, dynamic module routing, and responsive dashboard views.',
+        tech: ['Python', 'MySQL', 'SQL', 'Role-Based Access', 'GUI / Dashboard Design'],
+        functionality: [
+          'User authentication with role-based navigation permissions.',
+          'Dynamic module routing driven by MySQL configuration tables.',
+          'Clean dashboard presentation with structured error handling and debugging support.'
+        ],
+        contribution: 'Designed the relational MySQL schema, built the authentication and routing logic in Python, and refined the responsive user experience.',
+        results: 'Delivered a scalable, maintainable application foundation demonstrating clean separation between database configuration and UI presentation.'
+      }
+    ];
+
+    // Render Project Cards
+    const projectsGrid = document.getElementById('projects-grid');
+    projectsData.forEach((proj, idx) => {
+      const card = document.createElement('article');
+      card.className = 'glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group';
+      card.setAttribute('tabindex', '0');
+      card.setAttribute('role', 'button');
+      card.setAttribute('aria-label', `Open case study for ${proj.title}`);
+      card.onclick = () => openProjectModal(proj.id);
+      card.onkeydown = (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openProjectModal(proj.id);
+        }
+      };
+
+      card.innerHTML = `
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="font-mono text-xs text-sky-400">${proj.category}</span>
+            <span class="w-8 h-8 rounded-xl bg-white/5 group-hover:bg-sky-500 group-hover:text-slate-950 flex items-center justify-center text-slate-300 transition">
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </span>
+          </div>
+          <h3 class="font-display font-bold text-xl text-white group-hover:text-sky-300 transition mb-3">
+            ${proj.title}
+          </h3>
+          <p class="text-sm text-slate-300 leading-relaxed mb-5">
+            ${proj.shortDesc}
+          </p>
+        </div>
+        <div>
+          <div class="flex flex-wrap gap-1.5 mb-4">
+            ${proj.tech.map(t => `<span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 font-mono text-[11px] text-slate-300">${t}</span>`).join('')}
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono text-emerald-400">
+            <span>CASE STUDY // 0${idx + 1}</span>
+            <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture →</span>
+          </div>
+        </div>
+      `;
+      projectsGrid.appendChild(card);
+    });
+    lucide.createIcons();
+
+    // ---------------------------------------------------------
+    // 2. PROJECT CASE STUDY MODAL LOGIC
+    // ---------------------------------------------------------
+    const projectModal = document.getElementById('project-modal');
+    const modalCategory = document.getElementById('modal-category');
+    const modalTitle = document.getElementById('modal-title');
+    const modalBody = document.getElementById('modal-body');
+
+    function openProjectModal(projectId) {
+      const proj = projectsData.find(p => p.id === projectId);
+      if (!proj) return;
+
+      modalCategory.textContent = proj.category;
+      modalTitle.textContent = proj.title;
+      modalBody.innerHTML = `
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-2xl bg-obsidian/90 border border-white/10">
+            <p class="font-mono text-xs text-rose-400 uppercase mb-1.5">Problem Statement</p>
+            <p class="text-xs sm:text-sm text-slate-300">${proj.problem}</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-obsidian/90 border border-white/10">
+            <p class="font-mono text-xs text-emerald-400 uppercase mb-1.5">Engineering Solution</p>
+            <p class="text-xs sm:text-sm text-slate-300">${proj.solution}</p>
+          </div>
+        </div>
+
+        <div>
+          <p class="font-mono text-xs text-sky-400 uppercase mb-2">Key Functionality &amp; Scope</p>
+          <ul class="space-y-2">
+            ${proj.functionality.map(item => `
+              <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-200">
+                <span class="text-sky-400 font-bold">•</span>
+                <span>${item}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-sky-500/10 border border-sky-500/20">
+          <p class="font-mono text-xs text-sky-300 uppercase mb-1">My Contribution &amp; Documented Outcome</p>
+          <p class="text-xs sm:text-sm text-slate-200 mb-2">${proj.contribution}</p>
+          <p class="text-xs sm:text-sm text-emerald-300 font-medium">Outcome: ${proj.results}</p>
+        </div>
+
+        <div>
+          <p class="font-mono text-xs text-slate-400 uppercase mb-2">Technologies &amp; Protocols</p>
+          <div class="flex flex-wrap gap-2">
+            ${proj.tech.map(t => `<span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10 font-mono text-xs text-sky-300">${t}</span>`).join('')}
+          </div>
+        </div>
+      `;
+
+      projectModal.classList.remove('hidden');
+      projectModal.classList.add('flex');
+    }
+
+    document.getElementById('close-project-modal').addEventListener('click', () => {
+      projectModal.classList.add('hidden');
+      projectModal.classList.remove('flex');
+    });
+
+    projectModal.addEventListener('click', (e) => {
+      if (e.target === projectModal) {
+        projectModal.classList.add('hidden');
+        projectModal.classList.remove('flex');
+      }
+    });
+
+    // ---------------------------------------------------------
+    // 3. SKILL CATEGORY FILTERING
+    // ---------------------------------------------------------
+    const skillTabs = document.querySelectorAll('.skill-tab');
+    const skillCards = document.querySelectorAll('.skill-card');
+
+    skillTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const filter = tab.dataset.filter;
+
+        skillTabs.forEach(t => {
+          t.classList.remove('bg-sky-500', 'text-slate-950', 'font-semibold');
+          t.classList.add('bg-white/5', 'text-slate-300', 'font-medium');
+        });
+        tab.classList.add('bg-sky-500', 'text-slate-950', 'font-semibold');
+        tab.classList.remove('bg-white/5', 'text-slate-300', 'font-medium');
+
+        skillCards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // ---------------------------------------------------------
+    // 4. COMMAND PALETTE SEARCH (Ctrl+K / Cmd+K)
+    // ---------------------------------------------------------
+    const searchIndex = [
+      // Projects
+      ...projectsData.map(p => ({
+        type: 'Project',
+        title: p.title,
+        subtitle: p.shortDesc,
+        keywords: `${p.title} ${p.category} ${p.tech.join(' ')} ${p.shortDesc}`,
+        action: () => openProjectModal(p.id)
+      })),
+      // Skills
+      { type: 'Skill', title: 'Mitsubishi FX5U & Allen-Bradley MicroLogix 1400', subtitle: 'PLC programming, ladder logic, PID/scaling, I/O mapping', keywords: 'plc automation ladder fx5u micrologix 1400 pid scaling', href: '#skills' },
+      { type: 'Skill', title: 'AB Panel 800 (T4 & T7), Serial/Ethernet & Weintek HMI', subtitle: 'Serial & Ethernet comms, MC Protocol, Modbus, RS-232 / COM1, 4–20 mA analog', keywords: 'hmi panel 800 t4 t7 serial ethernet allen bradley weintek mc protocol modbus rs232 4-20 ma', href: '#skills' },
+      { type: 'Skill', title: 'Python, SQL & MySQL Development', subtitle: 'Database-driven applications, C, Java, PHP, HTML, CSS, JavaScript', keywords: 'python sql mysql c java php html css javascript programming', href: '#skills' },
+      { type: 'Skill', title: 'Test Cases, QC/Support Walkthroughs & SOP Creation', subtitle: 'New product/feature test cases and Standard Operating Procedures from engineering docs', keywords: 'sop standard operating procedure test cases qc support documentation', href: '#skills' },
+      // R&D
+      { type: 'R&D Lab', title: 'New Device Connectivity, Biometric Vendor Config & DAAS Sync', subtitle: 'Future expansion connectivity, vendor biometric setup, and audit-trail diagnostics', keywords: 'r&d device connectivity biometric vendor daas sthir audit trail', href: '#rnd' },
+      { type: 'R&D Lab', title: 'LUX & UV Sensor Integration & Reading Acquisition', subtitle: 'Integrating LUX and UV sensors with existing systems and validating readings', keywords: 'r&d lux uv sensor integration reading acquisition', href: '#rnd' },
+      // Experience & Education
+      { type: 'Experience', title: 'R&D Executive (1.5+ Years) — Mack Pharmatech Pvt. Ltd.', subtitle: 'Industrial automation, chambers, PLC/HMI, DAAS, SOPs & test cases', keywords: 'experience mack pharmatech r&d executive 1.5 years job', href: '#experience' },
+      { type: 'Experience', title: 'Python Programmer Intern — CodSoft', subtitle: '05 Jan 2024 – 05 Feb 2024 • Python development internship', keywords: 'internship codsoft python programmer', href: '#experience' },
+      { type: 'Education', title: 'Pursuing MCA & B.Sc. Computer Science (C.M.C.S., 2025)', subtitle: 'Currently pursuing MCA • B.Sc. CS CGPA 6.89 • Coursera Python Cert', keywords: 'education mca master of computer applications degree computer science cmcs coursera', href: '#experience' },
+      // Services & Actions
+      { type: 'Service', title: 'Freelance & Technical Consulting Services', subtitle: 'PLC/HMI consulting, custom web/dashboards, SOP & technical documentation', keywords: 'services freelance hire consulting dashboard sop', href: '#services' },
+      { type: 'Resume', title: 'View & Download Pratik Dawkhar Resume', subtitle: 'Direct PDF download (./img/Pratik_Dawkhar_Updated_Resume.pdf) & preview', keywords: 'resume cv download pdf', href: '#resume' },
+      { type: 'Contact', title: 'Contact Pratik Dawkhar (Email, Phone, LinkedIn, Instagram)', subtitle: 'dawkharpratik2002@gmail.com • +91 7448221267 • @papubhahi', keywords: 'contact email phone linkedin instagram papubhahi hire collaborate', href: '#contact' }
+    ];
+
+    const commandModal = document.getElementById('command-modal');
+    const commandInput = document.getElementById('command-input');
+    const commandResults = document.getElementById('command-results');
+    let selectedIndex = 0;
+    let filteredItems = [...searchIndex];
+
+    function openCommandPalette(initialQuery = '') {
+      commandModal.classList.remove('hidden');
+      commandModal.classList.add('flex');
+      commandInput.value = initialQuery;
+      renderCommandResults(initialQuery);
+      setTimeout(() => commandInput.focus(), 30);
+    }
+
+    function closeCommandPalette() {
+      commandModal.classList.add('hidden');
+      commandModal.classList.remove('flex');
+    }
+
+    function renderCommandResults(query) {
+      const q = query.trim().toLowerCase();
+      filteredItems = q
+        ? searchIndex.filter(item =>
+            item.title.toLowerCase().includes(q) ||
+            item.subtitle.toLowerCase().includes(q) ||
+            item.keywords.toLowerCase().includes(q) ||
+            item.type.toLowerCase().includes(q)
+          )
+        : [...searchIndex];
+
+      selectedIndex = 0;
+
+      if (filteredItems.length === 0) {
+        commandResults.innerHTML = `
+          <div class="py-10 text-center text-sm text-slate-400">
+            No matching items found for "<span class="text-white">${query}</span>". Try searching <span class="text-sky-400">FX5U</span>, <span class="text-sky-400">DAAS</span>, <span class="text-sky-400">Python</span>, or <span class="text-sky-400">Resume</span>.
+          </div>
+        `;
+        return;
+      }
+
+      commandResults.innerHTML = filteredItems.map((item, index) => `
+        <button type="button" data-idx="${index}"
+          class="cmd-result-item w-full text-left px-3.5 py-3 rounded-xl flex items-center justify-between gap-3 transition ${index === 0 ? 'bg-sky-500/15 border border-sky-500/30' : 'hover:bg-white/5 border border-transparent'}">
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded font-mono text-[10px] uppercase bg-white/10 text-sky-300">${item.type}</span>
+              <p class="text-sm font-semibold text-white truncate">${item.title}</p>
+            </div>
+            <p class="text-xs text-slate-400 truncate mt-1">${item.subtitle}</p>
+          </div>
+          <i data-lucide="corner-down-left" class="w-4 h-4 text-slate-500 shrink-0"></i>
+        </button>
+      `).join('');
+
+      lucide.createIcons();
+
+      document.querySelectorAll('.cmd-result-item').forEach(btn => {
+        btn.addEventListener('click', () => {
+          executeCommandItem(filteredItems[Number(btn.dataset.idx)]);
+        });
+      });
+    }
+
+    function executeCommandItem(item) {
+      if (!item) return;
+      closeCommandPalette();
+      if (item.action) {
+        item.action();
+      } else if (item.href) {
+        const target = document.querySelector(item.href);
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    document.getElementById('open-search-btn').addEventListener('click', () => openCommandPalette(''));
+    document.getElementById('close-search-btn').addEventListener('click', closeCommandPalette);
+
+    commandModal.addEventListener('click', (e) => {
+      if (e.target === commandModal) closeCommandPalette();
+    });
+
+    commandInput.addEventListener('input', (e) => {
+      renderCommandResults(e.target.value);
+    });
+
+    document.querySelectorAll('.quick-query').forEach(btn => {
+      btn.addEventListener('click', () => {
+        commandInput.value = btn.dataset.q;
+        renderCommandResults(btn.dataset.q);
+        commandInput.focus();
+      });
+    });
+
+    // Keyboard Shortcuts (Ctrl+K / Cmd+K, Arrow Navigation, Enter, Escape)
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (commandModal.classList.contains('hidden')) {
+          openCommandPalette('');
+        } else {
+          closeCommandPalette();
+        }
+      }
+
+      if (!commandModal.classList.contains('hidden')) {
+        const items = document.querySelectorAll('.cmd-result-item');
+        if (e.key === 'Escape') {
+          closeCommandPalette();
+        } else if (e.key === 'ArrowDown' && items.length > 0) {
+          e.preventDefault();
+          selectedIndex = (selectedIndex + 1) % items.length;
+          updateSelectedHighlight(items);
+        } else if (e.key === 'ArrowUp' && items.length > 0) {
+          e.preventDefault();
+          selectedIndex = (selectedIndex - 1 + items.length) % items.length;
+          updateSelectedHighlight(items);
+        } else if (e.key === 'Enter' && filteredItems[selectedIndex]) {
+          e.preventDefault();
+          executeCommandItem(filteredItems[selectedIndex]);
+        }
+      } else if (e.key === 'Escape' && !projectModal.classList.contains('hidden')) {
+        projectModal.classList.add('hidden');
+        projectModal.classList.remove('flex');
+      }
+    });
+
+    function updateSelectedHighlight(items) {
+      items.forEach((el, idx) => {
+        if (idx === selectedIndex) {
+          el.classList.add('bg-sky-500/15', 'border-sky-500/30');
+          el.classList.remove('border-transparent');
+          el.scrollIntoView({ block: 'nearest' });
+        } else {
+          el.classList.remove('bg-sky-500/15', 'border-sky-500/30');
+          el.classList.add('border-transparent');
+        }
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 6. DIRECT RESUME DOWNLOAD (PDF First, HTML Fallback)
+    // ---------------------------------------------------------
+    function downloadResumeFile() {
+      const pdfUrl = './img/Pratik_Dawkhar_Updated_Resume.pdf';
+      const pdfLink = document.createElement('a');
+      pdfLink.href = pdfUrl;
+      pdfLink.download = 'Pratik_Dawkhar_Updated_Resume.pdf';
+      document.body.appendChild(pdfLink);
+      pdfLink.click();
+      document.body.removeChild(pdfLink);
+
+      // Verify PDF availability over HTTP(S) and fall back to generated HTML if file:// or missing
+      if (window.location.protocol.startsWith('http')) {
+        fetch(pdfUrl, { method: 'HEAD' })
+          .then((res) => {
+            if (!res.ok) {
+              triggerHtmlResumeFallback('PDF not found at ./img/Pratik_Dawkhar_Updated_Resume.pdf — downloaded formatted resume instead.');
+            } else {
+              showToast('Downloading Pratik_Dawkhar_Updated_Resume.pdf...');
+            }
+          })
+          .catch(() => {
+            triggerHtmlResumeFallback('Downloaded formatted resume copy.');
+          });
+      } else {
+        showToast('Triggered ./img/Pratik_Dawkhar_Updated_Resume.pdf download (or use Save as PDF).');
+      }
+    }
+
+    function triggerHtmlResumeFallback(noticeText) {
+      const resumeHTML = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pratik_Dawkhar_Updated_Resume</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; color: #111827; max-width: 820px; margin: 32px auto; padding: 0 24px; line-height: 1.5; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: 0.5px; }
+  .subtitle { color: #0369a1; font-weight: bold; font-size: 13px; margin: 4px 0 8px; }
+  .contact { font-size: 12.5px; color: #374151; border-bottom: 2px solid #0f172a; padding-bottom: 12px; margin-bottom: 18px; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.8px; color: #0f172a; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-top: 18px; }
+  p, li { font-size: 13px; }
+  ul { padding-left: 18px; margin-top: 6px; }
+  .role-header { font-weight: bold; font-size: 13.5px; margin-top: 10px; }
+</style>
+</head>
+<body>
+  <h1>PRATIK DAWKHAR</h1>
+  <div class="subtitle">R&amp;D Executive | Industrial Automation | PLC &amp; HMI | DAAS Software | Python &amp; Database Development</div>
+  <div class="contact">
+    Email: dawkharpratik2002@gmail.com | Phone: +91 7448221267 | LinkedIn: https://www.linkedin.com/in/pratik-dawkhar-803629257
+  </div>
+
+  <h2>Professional Summary</h2>
+  <p>R&amp;D professional with a Bachelor's degree in Computer Science and practical experience supporting industrial automation, PLC/HMI development, DAAS software, troubleshooting, and software tools. Experienced in working with Allen-Bradley MicroLogix and Mitsubishi FX5U platforms, Allen-Bradley Panel 800 (T4/T7) and Weintek HMIs, Modbus/MC communication, analog 4-20 mA signals, Python, SQL/MySQL, and technical documentation. Focused on reliable system integration, structured troubleshooting, validation, and continuous improvement.</p>
+
+  <h2>Professional Experience</h2>
+  <div class="role-header">R&amp;D Executive | Mack Pharmatech Pvt. Ltd. (Current Role)</div>
+  <ul>
+    <li>Support R&amp;D activities involving industrial automation systems, chamber controls, PLC, HMIs, and DAAS software.</li>
+    <li>Work on DAAS/STHIR software investigations, event and audit-trail troubleshooting, data retrieval, reporting, and system observations.</li>
+    <li>Coordinate PLC/HMI development and modernization activities, including migration planning from Allen-Bradley MicroLogix 1400 to Mitsubishi FX5U.</li>
+    <li>Work with Allen-Bradley Panel 800 (T4 and T7 models) via Serial and Ethernet communication, Weintek MT-series HMIs, Mitsubishi FX communication settings, RS-232 interfaces, and PLC data/address mapping.</li>
+    <li>Contribute to analog-input configuration and signal integration for 4-20 mA temperature/humidity applications.</li>
+    <li>Prepare service reports, meeting minutes, technical justifications, SOPs, test cases, troubleshooting instructions, test observations, and customer/developer/QC/support communication.</li>
+    <li>Coordinate with internal teams, vendors, OEMs, and customers during testing, commissioning support, issue resolution, and stability observation.</li>
+  </ul>
+
+  <div class="role-header">Python Programmer Intern | CodSoft (05 January 2024 to 05 February 2024)</div>
+  <ul>
+    <li>Completed a four-week internship involving assigned Python programming projects and tasks.</li>
+  </ul>
+
+  <h2>Selected Projects &amp; Technical Contributions</h2>
+  <ul>
+    <li><strong>DAAS / STHIR Software Support &amp; System Improvement:</strong> Supported investigation and resolution of DAAS/chamber issues involving event processing, audit-trail timing, biometric/HMI time synchronization, data retrieval, reporting, and system observations.</li>
+    <li><strong>PLC Modernization: MicroLogix 1400 to Mitsubishi FX5U:</strong> Conversion planning and technical mapping between Allen-Bradley MicroLogix 1400 B and Mitsubishi FX5U across Main, Output, Process, Scaling, PID, Sensor Selection, and Dual SG ladder sections.</li>
+    <li><strong>PLC-HMI Integration:</strong> Allen-Bradley Panel 800 (T4/T7) serial/Ethernet communication and Mitsubishi FX5U / Weintek MT-series HMI configuration, including MC Protocol, RS-232/COM1, serial parameters, and 4-20 mA analog input channel planning.</li>
+    <li><strong>Python &amp; MySQL Navigation / Dashboard Application:</strong> Database-driven application with login, role-based navigation, module routing, dashboard presentation, and MySQL-backed configuration.</li>
+  </ul>
+
+  <h2>Technical Skills</h2>
+  <p><strong>PLC &amp; Automation:</strong> Allen-Bradley MicroLogix 1400, Mitsubishi FX5U, ladder logic concepts, I/O mapping, PID/scaling concepts, 4-20 mA analog signals</p>
+  <p><strong>HMI &amp; Communication:</strong> AB Panel 800 (T4 &amp; T7), Serial &amp; Ethernet comms, Weintek MT-series HMI, RS-232, MC Protocol, Modbus concepts, serial communication configuration</p>
+  <p><strong>Software &amp; Programming:</strong> Python, C, Java, PHP, HTML, CSS, JavaScript</p>
+  <p><strong>Database &amp; Systems:</strong> SQL, MySQL, database-driven applications, Linux basics, troubleshooting</p>
+  <p><strong>Engineering Work:</strong> SOPs, test cases, QC &amp; support walkthroughs, technical documentation, service reports, MOM, test observations, troubleshooting, validation support, vendor/OEM/customer coordination</p>
+
+  <h2>Education &amp; Certification</h2>
+  <ul>
+    <li><strong>Bachelor of Computer Science:</strong> C. M. C. S. | 2025 | 6.89</li>
+    <li><strong>HSC:</strong> New English School and Junior College, Baragaon Pimpri | 2021 | 67.5%</li>
+    <li><strong>SSC:</strong> New English School and Junior College, Baragaon Pimpri | 2019 | 57.5%</li>
+    <li><strong>Python Certificate - Coursera (18 August 2023):</strong> https://coursera.org/verify/profession%20al-cert/K6MDD3BZTALK</li>
+  </ul>
+
+  <h2>Languages</h2>
+  <p>English | Hindi | Marathi</p>
+</body>
+</html>`;
+
+      const blob = new Blob([resumeHTML], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Pratik_Dawkhar_Resume.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(noticeText);
+    }
+
+    // ---------------------------------------------------------
+    // 7. CLIPBOARD COPY & CONTACT FORM VALIDATION
+    // ---------------------------------------------------------
+    function copyText(text, label) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast(`${label} copied to clipboard!`);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast-box');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3400);
+    }
+
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      const email = document.getElementById('sender-email').value.trim();
+      const purpose = document.getElementById('inquiry-purpose').value;
+      const message = document.getElementById('sender-message').value.trim();
+
+      if (!name || !email || !email.includes('@') || !message) {
+        formFeedback.textContent = 'Please complete your name, a valid email address, and your message before sending.';
+        formFeedback.className = 'p-3.5 rounded-xl text-xs font-medium bg-rose-500/15 border border-rose-500/30 text-rose-300';
+        formFeedback.classList.remove('hidden');
+        return;
+      }
+
+      const subject = encodeURIComponent(`[Portfolio Inquiry] ${purpose} — from ${name}`);
+      const body = encodeURIComponent(
+        `Hello Pratik,\n\nName: ${name}\nEmail: ${email}\nInquiry Type: ${purpose}\n\nMessage:\n${message}\n\nBest regards,\n${name}`
+      );
+
+      formFeedback.textContent = 'Opening your email client with your pre-filled inquiry to dawkharpratik2002@gmail.com...';
+      formFeedback.className = 'p-3.5 rounded-xl text-xs font-medium bg-emerald-500/15 border border-emerald-500/30 text-emerald-300';
+      formFeedback.classList.remove('hidden');
+
+      window.location.href = `mailto:dawkharpratik2002@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
